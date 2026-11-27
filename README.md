@@ -1,16 +1,22 @@
-## Hi there 👋
+Oi! Eu sou a Amanda
 
-<!--
-**amandavieirag/amandavieirag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Tenho estudado programação e descobrindo cada vez mais coisas que posso criar com ela.
 
-Here are some ideas to get you started:
+Atualmente estou aprendendo desenvolvimento web e tentando colocar em prática tudo que venho estudando.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Sobre mim
+
+🌱 Estudando HTML, CSS e JavaScript
+
+🐍 Também explorando Python e Node.js
+
+💻 Gosto de aprender coisas novas e criar meus próprios projetos
+
+🎮 Tenho interesse em tecnologia, jogos e desenvolvimento
+
+Tecnologias
+HTML
+CSS
+JavaScript
+Python
+Node.js
